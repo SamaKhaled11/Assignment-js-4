@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title></title>
+</head>
+<body class="bg-c">
+    <nav id="nav" class="navbar d-none bg-c login">
+        <div class="container">
+            <a class="navbar-brand ms-5 text-white">SMART LOGIN</a>
+            <button id="logout" onclick="getForm()" type="button" class="btn btn-outline-warning">Logout</button>
+        </div>
+    </nav>
+    <div id="Welcome" class="w-100 d-none vh-100 d-flex align-items-center justify-content-center">
+        <div class="login w-50 bg-c p-5 rounded">
+            <h1 id="userWelcome" class="text-center"></h1>           
+        </div>
+    </div>
+    <div class="container w-60 mt-5">
+        <div class=" login w-100 d-flex flex-column bg-c">
+            <h1 id="form" class="w-75 m-auto mt-5 text-center">Smart Login System</h1>
+            <input id="uName" type="text" class="d-none text-white form-control w-80 shadow-none m-auto mt-3 bg-transparent" placeholder="Enter your name">
+            <input id="uEmail" type="text" class="text-white form-control w-80 shadow-none m-auto mt-3 bg-transparent" placeholder="Enter your email">
+            <input id="uPassword" type="password" class="text-white form-control shadow-none w-80 m-auto mt-3 bg-transparent " placeholder="Enter your password">
+            <p id="success" class="w-75 m-auto  text-center text-success pb-5 d-none">Success</p>
+            <p id="reqI" class="w-75 m-auto  text-center text-danger pb-5 d-none">All inputs is required</p>
+            <p id="exist" class="w-75 m-auto  text-center text-danger pb-5 d-none">email is already exist</p>
+            <button id="submit" onclick="userLogin()" type="button" class="btn btn-outline-dark w-80 m-auto mt-4 mb-3">Login</button>
+            <button id="addU" onclick="addUser()" type="button" class="d-none btn btn-outline-dark w-80 m-auto mt-4 mb-3">Sign Up</button>
+            <p id="signup" class="w-75 m-auto  text-center text-white pb-5">Don’t have an account?<button onclick="uSingUp()" class="border-0 bg-transparent text-white">Sign Up</button></p>
+            <p id="signin" class="w-75 m-auto  text-center text-white pb-5 d-none">You have an account?<button onclick="uSingIn()" class=" border-0 bg-transparent text-white">Signin</button></p>
+        </div>
+    </div>
+    <script src="bootstrap.bundle.js"></script>
+    <script src="jmain.js"></script>
+</body>
+</html>
